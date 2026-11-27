@@ -1,0 +1,12 @@
+{
+  "name": "node-urlpattern-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local URLPattern API playground",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

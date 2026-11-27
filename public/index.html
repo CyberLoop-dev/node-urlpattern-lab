@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>URLPattern Lab</title><link rel="stylesheet" href="/styles.css"></head>
+<body><main class="shell">
+<header><p class="eyebrow">BROWSER API PLAYGROUND</p><h1>URLPattern <span>Lab</span></h1><p>Try a pattern, enter a URL, and inspect the matched components and named groups.</p></header>
+<section class="panel">
+<label for="pattern">Pattern</label><input id="pattern" value="https://example.com/:lang/docs/:page">
+<label for="url">URL to test</label><input id="url" value="https://example.com/en/docs/getting-started">
+<div class="actions"><button id="match">Match URL</button><button id="sample" class="secondary">Load sample</button></div>
+<p id="support" class="muted"></p><div id="status" role="status" class="status">Ready</div>
+</section>
+<section class="panel"><h2>Match details</h2><pre id="output">Press “Match URL” to inspect the result.</pre></section>
+<footer>Runs locally in your browser. No URLs are requested by this page.</footer>
+</main><script src="/app.js"></script></body></html>
